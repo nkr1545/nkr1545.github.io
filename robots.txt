@@ -1,0 +1,5 @@
+# 고픽(nkr1545.github.io). 검색엔진과 AI 크롤러 모두 허용한다.
+User-agent: *
+Allow: /
+
+Sitemap: https://nkr1545.github.io/gopick/schedule/sitemap.xml
